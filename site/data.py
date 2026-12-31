@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "eval"))
 from fetch import get, name_of  # noqa: E402  the card names and the polite download fetch.py uses
 
-LIVE = {"joespeaking": "https://joespeaking.com/landing/og/home-en.jpg", "hubeiqiao": "https://hubeiqiao.com/share/og-home.jpg"}
+LIVE = {"joespeaking": "https://joespeaking.com/landing/og/home-en.jpg", "hubeiqiao": "https://hubeiqiao.com/share/og-home-v5.jpg"}
 
 
 def sites():
